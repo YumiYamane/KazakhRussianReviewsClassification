@@ -192,8 +192,11 @@ The model can be updated periodically using the newly collected reviews. The new
 ## Limitations
 
 First of all, the training set and validation sets were small, they contained only 313 and 79 reviews respectively, because most of the reviews in the original dataset with the size of 2000 belonged to the ‘positive_experience’ category and their number had to be reduced for a balance.
+
 Second, some categories have similar meanings such as ‘positive_experience’ and ‘low_quality_but_acceptable’, ‘product_defect’ and ‘wrong_or_missing_item’, making them difficult to distinguish.
+
 Third, the training and the validation sets do not have mixed language reviews, which might be present in real life.
+
 Finally, the limitations above affect the models’ performances considerably, so the predictions would require human review in highly uncertain cases.
 
 ## AI disclosure
@@ -203,5 +206,7 @@ AI was used to assist in coding, but the suggested code snippets were checked, s
 ## References
 
 russian_reviews_dataset https://github.com/akanat/russian_reviews_dataset.git
+
 KazSAnDRA https://github.com/IS2AI/KazSAnDRA.git
+
 Kaspi shop used for the test set collection https://kaspi.kz/shop/almaty/
