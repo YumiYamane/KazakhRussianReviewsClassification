@@ -149,7 +149,7 @@ The LSTM's performance has not changed much, while Ditil-mBERT demonstrates a si
 
 ### Confusion matrices on the test set
 
-![Test Confusion Matrices](test_confusion_matrices.png)
+![Test Confusion Matrices](results/test_confusion_matrices.png)
 
 Both models are good at identifying positive_experience reviews, possibly due to class imbalance in the training set, where positive_experience samples were dominating.
 The LSTM classifies 21 of the product_defect reviews as other_unclear, while only 2 actual product_defect reviews were classified correctly. Distil-mBERT, on the other hand, predicted product_defect either as product_defect or low_quality_but_acceptable, though it is good at identifying true low_quality_but_acceptable reviews (9 out of 10).
