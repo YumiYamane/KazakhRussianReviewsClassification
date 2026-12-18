@@ -26,9 +26,11 @@ The trained checkpoint files of this model are too large to upload to GitHub, so
 
 seed 42 https://drive.google.com/file/d/15qCLCO8zqlL8L-uBBnqGdcyi6dWQHNs3/view?usp=drive_link
 
-seed 123 https://drive.google.com/file/d/1uxwwNK9sTc10-GgCNg0k_ECojTqocXwl/view?usp=drive_link
+seed 123 https://drive.google.com/file/d/1Ayk-bwgoFOn8Um5Hpna1GeFss2nn1qb2/view?usp=drive_link
 
-seed 2026 https://drive.google.com/file/d/1VcGYHelMvwLN0XO57g5m831U89HuGPCa/view?usp=drive_link
+seed 2026 https://drive.google.com/file/d/1ikaUzNnJgE4EEA68VQ0YJsNuS57DH6nN/view?usp=drive_link
+
+(**LSTM checkpoints** can be found here, on GitHub)
 
 ## Introduction 
 The main goal of this project was to identify whether a fine-tuned pretrained Transformer classifies real product reviews better than an LSTM trained from scratch. 
@@ -80,6 +82,8 @@ In a forward pass, we pack a padded sequence to make the model process only the 
 The second model is the pretrained multilingual Transformer ‘distilbert/distilbert-base-multilingual-cased’.
 
 The model uses its pretrained multilingual tokenizer to convert reviews into input IDs and attention masks.
+
+The model has 6 Transformer layers, 768 dimension size of embedding and hidden layers, and 12 attention heads.
 
 The maximum sequence length was set to 128.
 
@@ -220,3 +224,5 @@ russian_reviews_dataset https://github.com/akanat/russian_reviews_dataset.git
 KazSAnDRA https://github.com/IS2AI/KazSAnDRA.git
 
 Kaspi shop used for the test set collection https://kaspi.kz/shop/almaty/
+
+Pretrained Transformer Distil-mBERT https://huggingface.co/distilbert/distilbert-base-multilingual-cased
