@@ -20,6 +20,16 @@
 
 The last section in the main notebook and the `InferenceDemo.ipynb` notebook allow us to see predictions on a new input.
 
+### Distil-mBERT checkpoints
+
+The trained checkpoint files of this model are too large to upload to GitHub, so the links are provided instead:
+
+seed 42 https://drive.google.com/file/d/15qCLCO8zqlL8L-uBBnqGdcyi6dWQHNs3/view?usp=drive_link
+
+seed 123 https://drive.google.com/file/d/1uxwwNK9sTc10-GgCNg0k_ECojTqocXwl/view?usp=drive_link
+
+seed 2026 https://drive.google.com/file/d/1VcGYHelMvwLN0XO57g5m831U89HuGPCa/view?usp=drive_link
+
 ## Introduction 
 The main goal of this project was to identify whether a fine-tuned pretrained Transformer classifies real product reviews better than an LSTM trained from scratch. 
 
