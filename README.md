@@ -24,11 +24,11 @@ The last section in the main notebook and the `InferenceDemo.ipynb` notebook all
 
 The trained checkpoint files of this model are too large to upload to GitHub, so the links are provided instead:
 
-seed 42 https://drive.google.com/file/d/15qCLCO8zqlL8L-uBBnqGdcyi6dWQHNs3/view?usp=drive_link
+seed 42 https://drive.google.com/file/d/1ikaUzNnJgE4EEA68VQ0YJsNuS57DH6nN/view?usp=drive_link
 
 seed 123 https://drive.google.com/file/d/1Ayk-bwgoFOn8Um5Hpna1GeFss2nn1qb2/view?usp=drive_link
 
-seed 2026 https://drive.google.com/file/d/1ikaUzNnJgE4EEA68VQ0YJsNuS57DH6nN/view?usp=drive_link
+seed 2026 https://drive.google.com/file/d/1HVW9ZJvY_stMTcO8UaC5MCKzX5hKaXI-/view?usp=drive_link
 
 (**LSTM checkpoints** can be found here, on GitHub)
 
