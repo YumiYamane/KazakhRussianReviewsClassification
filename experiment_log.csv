@@ -1,0 +1,8 @@
+model,seed,status,epochs,learning_rate,batch_size,accuracy,macro_f1,error
+LSTM,42,completed,20,0.0003,16,0.253164557,0.19942029,
+LSTM,123,completed,20,0.0003,16,0.215189873,0.188890676,
+LSTM,2026,completed,20,0.0003,16,0.316455696,0.261108509,
+Distil-mBERT,42,completed,5,2.00E-05,16,0.620253165,0.526664512,
+Distil-mBERT,123,completed,5,2.00E-05,16,0.721518987,0.624184704,
+Distil-mBERT,2026,completed,5,2.00E-05,16,0.64556962,0.527254315,
+Distil-mBERT Frozen,42,completed,5,2e-05,16,0.43037974683544306,0.16134453781512606,

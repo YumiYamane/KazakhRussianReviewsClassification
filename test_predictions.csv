@@ -1,0 +1,103 @@
+id,language,text,label,true_label,LSTM_prediction,Distil_prediction
+1,ru,"Купила чтобы заряжать через адаптер от макбука, заряжает очень быстро и телефон долго держит батарейку.",3,positive_experience,other_unclear,low_quality_but_acceptable
+2,kk,Заряд мүлдем берген жоқ.,0,product_defect,wrong_or_missing_item,wrong_or_missing_item
+3,kk,Өтірік зарядка алмайды телефон.,0,product_defect,other_unclear,positive_experience
+4,ru,Кабель отлично работает и быстро заряжает телефон и сам кабель отличного качества.,3,positive_experience,positive_experience,positive_experience
+5,kk,"Бір минут жасады, сосын жасамай қалды.",0,product_defect,other_unclear,product_defect
+6,ru,Супер! Хороший телефон! Спасибо Sulpak за быструю доставку.,3,positive_experience,positive_experience,positive_experience
+7,kk,"Арзан, бірақ сапасы жақсы екен.",3,positive_experience,positive_experience,low_quality_but_acceptable
+8,mixed,"Бағасына стоит. Бірақ бір шрупы түгел емес, тұрмайды қатып.",1,wrong_or_missing_item,other_unclear,low_quality_but_acceptable
+9,ru,"Подставка сам хорошая, держит даже планшет.",3,positive_experience,other_unclear,low_quality_but_acceptable
+10,ru,"Удобная прочная подставка, взял для подарков.",3,positive_experience,other_unclear,positive_experience
+11,mixed,"Дәл сол бірақ наоборот тұрады екен, я болмаса бракованный.",0,product_defect,other_unclear,low_quality_but_acceptable
+12,mixed,Мықты екен. Всем советую.,3,positive_experience,positive_experience,other_unclear
+13,ru,"Отличный Power bank. тяжеловатый немного, конечно. Не для ежедневного использования в сумочке. А так в дорогу или в путешествие самое то! Рекомендую! Galaxy S8+ заряжает 5 полных раз, что, конечно, очень радует)",3,positive_experience,other_unclear,positive_experience
+14,ru,Привезли не оригинальный павэрбанк проверить легко просто подключаем само заряд индексации не должно быть нету серийников  не было наклейки на разёмах  наклейка не проходит для проверки подлинности.,1,wrong_or_missing_item,other_unclear,product_defect
+15,ru,"Быстро разряжается, ёмкость не совпадает. Продавец Panda House написал им ватцап, не отвечает. Продавца не рекомендую!",0,product_defect,low_quality_but_acceptable,positive_experience
+16,ru,"Товар не одевается, слетает с макбука.",0,product_defect,other_unclear,low_quality_but_acceptable
+17,kk,Ұнамады. Тұрмайды макбукта. Ыңғайсыз.,0,product_defect,low_quality_but_acceptable,positive_experience
+18,ru,"Легкая и красивая, не пачкается, в играх ведёт себя очень классно. Пока все нравится.",3,positive_experience,positive_experience,low_quality_but_acceptable
+19,ru,"Доставили товар в течение часа. Всё работает, спасибо.",3,positive_experience,positive_experience,positive_experience
+20,ru,Раньше срока доставили. Спасибо. Одна из лучших мышки от Logitech.,3,positive_experience,other_unclear,positive_experience
+21,ru,"Ужасное качество. Я не знаю кто пишет тут отзывы. Я в шоке. Выбрала два товара по отличному рейтингу, мышь тормозит. Брала для игры. Это жесть. Дикие зависания. На 2 день вообще отказалась нормально работать. Кнопки прожимаются боковые через раз. А на них скилы стоят... Пока ждала заказ, купила в магазине самую дешевую. Так вот, она работает намного лучше...",0,product_defect,positive_experience,positive_experience
+22,mixed,"Товар өте нашар сапада, AMAHAT магазинінен алмаңыздар, өте дөрекі, клиентпен дұрыс сөйлесе алмайды. Мышка вообще дұрыс жұмыс жасамайды, мышка сапасы нашар. Мен возврат жасасам қабылдамады, 9 мың теңге далаға ұшты, өкініп қалдым осы магазиннен заказ жасап.",0,product_defect,product_defect,product_defect
+23,kk,"Барлығы өте жақсы, уақытында, таза Дүкеншілергеде жеткізушілергеде бес. Өте ризамыз барлықтарыңыға.",3,positive_experience,other_unclear,positive_experience
+24,ru,"Какой-то палённый пауэрбэнк. Показывает 2 заряда, но не заряжает, а потом садится. Заряжаешь сам пауэрбэнк — не все разъемы реагируют.",0,product_defect,other_unclear,low_quality_but_acceptable
+25,kk,1 айдан соң істемей қалды.,0,product_defect,other_unclear,product_defect
+26,ru,"В восторге от качества мойки. Очень мощный, легкий, удобный. Инструкция понятна, все соответствует написанному.",3,positive_experience,other_unclear,low_quality_but_acceptable
+27,kk,"Қуанышымда шек жоқ, бұрыннан дивандарды тазалауға алғым келіп журген. Күте тұрғаным жақсы болыпты, пароочиститель функциясымен қоса алдым. Үйлерінде балалары бар адамдарға ең керек зат.",3,positive_experience,wrong_or_missing_item,positive_experience
+28,ru,"Мне не понравился, выбирала по отзывам, но я разочарована.",4,other_unclear,product_defect,positive_experience
+29,ru,"Очень простые и примитивные весы, поэтому такая цена. В комплекте есть батарейки, взвешивают правильно, есть граммы и унции, мл. нет. Сколько прослужат неизвестно, очень хрупкие, кнопки щёлкают.",2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+30,mixed,"Бірінші рет қолданып отырмын, жақсы ұнады, тек бір минусы-астыңғы жағы ровно емес әрине зат қосып өлшегенде ровно болады. Бірақ производстводан сияқты деп отырмын, жасап тұр грамм дәл көрсетеді, батарея бірге жүредіү",3,positive_experience,other_unclear,product_defect
+31,ru,Хороший микрофон за свою цену.,3,positive_experience,positive_experience,low_quality_but_acceptable
+32,kk,Товар өте күшті. Дауысты анық жазады.,3,positive_experience,other_unclear,low_quality_but_acceptable
+33,ru,"Отличный микрофон! Только жаль, что общего чехла нет, а так все четко.",3,positive_experience,other_unclear,positive_experience
+34,ru,"Для ведения блога контента не пойдет однозначно, звук так же записывает, как и на телефоне.",2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+35,kk,"Сапасы нашар екен, телефонның микрофоны жақсырақ жазады, екі мыңыншы жылдардың басындағы Нокиалар құсап.",0,product_defect,other_unclear,product_defect
+36,ru,"На вид приемлемый, качество звука не смогла оценить так как пришел без адаптера.",1,wrong_or_missing_item,product_defect,low_quality_but_acceptable
+37,ru,"Уже 1–2 месяца пользуюсь. Читал в отзывах, что у некоторых ломалось через неделю, но у меня всё работает отлично. Музыку слушаю нечасто, басы хорошие, для фильмов и сериалов тоже подходит, советую заказать. Батарея держится хорошо: если пользоваться редко, хватает примерно на неделю, а при частом использовании — на 1–2 дня.",3,positive_experience,other_unclear,low_quality_but_acceptable
+38,ru,Отличные наушники. Советую.,3,positive_experience,positive_experience,positive_experience
+39,mixed,Өте жақсы скидкамен алдықұлым неше күннен бері сұрап жүр еді осы наушникті. Продавец қыздарға рахмет. Заказымды тез выдача жасап.,3,positive_experience,other_unclear,product_defect
+40,kk,"Сапасы жақсы, бәрі жақсы жұмыс жасап тұр.",3,positive_experience,positive_experience,positive_experience
+41,mixed,"Бағасына стоит, нормальный болады.",2,low_quality_but_acceptable,positive_experience,low_quality_but_acceptable
+42,ru,"Наушники за свою цену отличные. Кейс садится на глазах, плохая батарея.",2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+43,ru,Наушники вообще не подключаются.,0,product_defect,other_unclear,low_quality_but_acceptable
+44,mixed,"Вообще істемейді, келгелі қосылмады. Зарядкаға да қойдым, істемейді. Ужас, даже 1 жұлдыз қоюға жалко.",0,product_defect,other_unclear,product_defect
+45,kk,Онша емес алмауларыңызды сұраймын сұразу істемей қалды.,0,product_defect,other_unclear,product_defect
+46,ru,"Колонка ужасная, качество 0, динамик спереди, где надпись на фото видно, по бокам декоративно сделали, доверился отзывам и очень пожалел, китайский ширпотреб.",0,product_defect,other_unclear,positive_experience
+47,ru,"Такая маленькая, ну громкая, класс.",3,positive_experience,positive_experience,positive_experience
+48,kk,"Серуенге, походка шыққанда, өте ыңғайлы колонка. Даусы жақсы шығады. Сапасы жақсы.",3,positive_experience,positive_experience,low_quality_but_acceptable
+49,ru,"Не советую брать, долго заряжается и быстро садится. Полная зарядка на 3 часа, ели хватит, а заряжается 2- 3 часа.",0,product_defect,positive_experience,low_quality_but_acceptable
+50,ru,"Здравствуйте. Колонка просто супер. Звук отличный, громкость хорошая.",3,positive_experience,positive_experience,low_quality_but_acceptable
+51,ru,Пойдет за такие деньги. Баса нет практически.,2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+52,ru,"Заказ пришёл очень быстро и точно в срок. Всё полностью соответствует комплектации. В комплекте есть инструкция сразу на русском и казахском языках, всё чётко и понятно. Стилус работает отлично, очень довольна покупкой!",3,positive_experience,wrong_or_missing_item,positive_experience
+53,kk,Немере қызыма ұнады. Жақсы.,3,positive_experience,positive_experience,positive_experience
+54,kk,"Өте күшті. Тез жеткізіп берді, упаковкасы мықты. Істетіп көрдім, барлығы істеп тұр, рахмет.",3,positive_experience,positive_experience,positive_experience
+55,kk,"Керемет екен, универсал екен бәріне кете береді.",3,positive_experience,product_defect,other_unclear
+56,ru,"Стилус как то неисправно работает. Когда пишу, то буквы сразу исчезают, рисует только прерывисто. Даже после смены кончика ничего не изменилось.",0,product_defect,low_quality_but_acceptable,product_defect
+57,ru,Стоит своей цены.,2,low_quality_but_acceptable,positive_experience,positive_experience
+58,ru,Работает только под углом.,0,product_defect,other_unclear,low_quality_but_acceptable
+59,mixed,Музыка жок вообще ішінде.,1,wrong_or_missing_item,other_unclear,positive_experience
+60,kk,"Мұз жоқ, істемейді флешка.",0,product_defect,positive_experience,low_quality_but_acceptable
+61,kk,Дұрыс жұмыс жасамай тұр. Оқымай қала береді. Текке тұр.,0,product_defect,other_unclear,low_quality_but_acceptable
+62,kk,"Өте сапалы флеш карта екен, ойдан шықты. Еңбегің жана берсін!!! ИП Ерасыыл.",3,positive_experience,other_unclear,positive_experience
+63,kk,Зор.,3,positive_experience,other_unclear,other_unclear
+64,ru,"Флешка пустая, я заказывал с песнями. Зачем так обманывать? Короче, шляпа.",1,wrong_or_missing_item,other_unclear,positive_experience
+65,kk,Өлеңдері өтірік екен.,4,other_unclear,low_quality_but_acceptable,low_quality_but_acceptable
+66,ru,"Я ожидаю хорошую мышь, которая не будет лагать.",4,other_unclear,other_unclear,positive_experience
+67,ru,"Мышка просто отличная, за свои деньги. Заряд держится больше недели, есть несколько видов подключения, станция очень удобная и сама мышка удобно лежит в руке. Всем советую, за свои деньги просто супер!",3,positive_experience,positive_experience,positive_experience
+68,ru,"Не так уж шустрая, для работы с документами пойдет.",2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+69,mixed,"Мышка, келгенде жақсы істеген 14 ноябрьде бірақ кәзір өте қатты қаттады, қатып қатып істеп тұр.",0,product_defect,other_unclear,product_defect
+70,ru,Блютуз адаптера нет.,1,wrong_or_missing_item,positive_experience,low_quality_but_acceptable
+71,ru,"Отличное кресло, очень понравилось, для игр самое то.",3,positive_experience,positive_experience,positive_experience
+72,ru,"Брак, спинка кресла.",0,product_defect,other_unclear,low_quality_but_acceptable
+73,kk,Өте күшті. Алғысым шексіз.,3,positive_experience,positive_experience,positive_experience
+74,kk,"Қадамдарды нақты есептейді. Батареясы керемет ұстайды, 4 күн болды әлі 70% тұр. GPS дұрыс көрсетеді.",3,positive_experience,positive_experience,product_defect
+75,ru,"На самсунг галакси S25+ не очень, очень и не быстрая, а просто заряжается. Таких у меня полно, а я хотел именно очень быструю зарядку.",4,other_unclear,other_unclear,low_quality_but_acceptable
+76,ru,Медленно заряжает.,0,product_defect,other_unclear,low_quality_but_acceptable
+77,ru,"Работает на других смартфонов, но именно на мою не работает, и плюс получила подарок.",4,other_unclear,other_unclear,positive_experience
+78,kk,"Сынбай келді, ұнады алайда спирт суртетин, тазалайтын ешқандай заты келмеди. Менің ойымша ол миндетти турде болу керек.",1,wrong_or_missing_item,other_unclear,product_defect
+79,ru,Товар брак.,0,product_defect,product_defect,other_unclear
+80,kk,Пупыркасы болмайды сыртында. Жай коробкаға салынған.,1,wrong_or_missing_item,other_unclear,low_quality_but_acceptable
+81,kk,"Өте жақсы сапалы екен, ұнады.",3,positive_experience,positive_experience,positive_experience
+82,ru,"Чехол качественный, советую.",3,positive_experience,positive_experience,other_unclear
+83,kk,Телефон үйлеспей қалды сыймай қалды.,0,product_defect,other_unclear,product_defect
+84,ru,"На вид качественный, быстро доставили, надеюсь прослужит долго.",3,positive_experience,other_unclear,low_quality_but_acceptable
+85,kk,"Тез заряд береді, көңілімнен шықты.",3,positive_experience,positive_experience,low_quality_but_acceptable
+86,kk,"Өте керемет, ұнады. Рахмет сіздерге, сапасы жақсы.",3,positive_experience,positive_experience,positive_experience
+87,kk,"Ой отзывтарға сеніп алып едім, маған жарамайды екен, басқасын заказ беру керек болды қайтадан, қайран 14 000 тенгем ай желге.",0,product_defect,other_unclear,product_defect
+88,ru,"Пришли на 3 дня раньше, качество отличное, звук хороший! Брали детям в подарок!",3,positive_experience,other_unclear,positive_experience
+89,kk,Өзім 2017жылы осы наушниктің 510вт алған болатынмын 5 жыл ұстадым. Качество мощный 2024 те 520вт алған болатынмын 3 ші күн болды тыңдап жатқаныма 65-70 % бар әлі. Алаңсыз құлағымда кемінде күніне 8-9 сағат тағамын. Негізі 58 сағатта шыдайды деп жазылған ау. Шынымен шыдайды екен. Алатын кісілер бұл шынайы отзыв. Бұрын сенбейтін едім өзінің адамдарын жаздыртып қояды деп. Жоқ шынымен JBL деген наушник өте мықты. Алыңыздар өкінбейсіздер. Grand market красавчик.,3,positive_experience,other_unclear,product_defect
+90,ru,"Наушники отключились и больше не работают. Попытался зарядить, но даже не заряжается. Не знаю что делать, наушники не включаются. Купил всего день назад.",0,product_defect,low_quality_but_acceptable,product_defect
+91,ru,"Наушники некачественные, звук не очень. Тихо поёт, за свою цену не стоит. Не советую.",0,product_defect,positive_experience,low_quality_but_acceptable
+92,kk,Өте нашар даусы дұрыс шықпайды.,0,product_defect,positive_experience,low_quality_but_acceptable
+93,ru,"Наушники не плохие, учитывая цену и качество сборки. Как по мне звук плоский, для прослушивания попсы нормально. Заряд держат долго, что радует. Наушники маленькие, на голове сидят плохо, давят уши, но это сугубо индивидуально для каждого.",2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+94,kk,"Зарядка ұзаққа жетеді, муз тыңдауға ыңғайлы екен. Бірақ сөйлескен кезде даусын гүжірлеп, анық емес естіледі. .",2,low_quality_but_acceptable,low_quality_but_acceptable,low_quality_but_acceptable
+95,ru,"Ужасный микрофон, без звуковой карты, отвратно работает. Слишком форсят в интернете.",1,wrong_or_missing_item,product_defect,low_quality_but_acceptable
+96,ru,Микрофон классный! Магазину INFINITY TRADE огромное спасибо за высокий сервис и надежную доставку!,3,positive_experience,positive_experience,positive_experience
+97,ru,"Просто ужасный звук, чтобы хорошо слышно надо прям 5 см максимум от микрофона что за бред.",0,product_defect,other_unclear,low_quality_but_acceptable
+98,ru,"Не жалейте для себя, купите более мощный микрофон. Для начинающих пойдет.",2,low_quality_but_acceptable,other_unclear,low_quality_but_acceptable
+99,ru,"При разговоре, собеседник слышит электрические звуки.",0,product_defect,other_unclear,low_quality_but_acceptable
+100,ru,"Отказал, оказался бракованным.",0,product_defect,other_unclear,positive_experience
+101,ru,"Игра понравилась сыну, спасибо.",3,positive_experience,positive_experience,positive_experience
+102,kk,"Мен екі телевизор алдым, сапасы өте күшті, маған ұнады, Каспиге рахмет!",3,positive_experience,positive_experience,positive_experience
